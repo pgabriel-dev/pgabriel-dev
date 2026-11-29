@@ -1,4 +1,10 @@
-<div align="center">
+```
+██████  █████
+██  ██ ██
+██████ ██  ███
+██     ██   ██
+██      █████
+```
 
 # Paulo Gabriel
 
@@ -6,8 +12,6 @@
 
 [![Instagram](https://img.shields.io/badge/Instagram-000000?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/_pgxzt)
 [![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/pgabriel-dev)
-
-</div>
 
 ---
 
