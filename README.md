@@ -1,8 +1,7 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Paulo Gabriel — Desenvolvedor em formação"/>
+<img src="./banner.svg" width="100%" alt="Paulo Gabriel - Desenvolvedor em formação"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-PERFIL)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/_pgxzt)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/pgabriel-dev)
 
@@ -11,12 +10,12 @@
 ## Sobre
 
 Sou estudante do ensino médio técnico em Desenvolvimento de Sistemas na ETEC Valdivino
-Antonio Marcusso. Uso este GitHub para registrar o que estou construindo: projetos da
+Antonio Marcusso. Uso este GitHub para guardar o que estou construindo: projetos da
 escola, exercícios e experimentos próprios.
 
-Meu foco atual é desenvolvimento web — HTML, CSS, JavaScript e banco de dados — e estou
-começando os estudos em cibersegurança. Prefiro entregar poucos projetos bem documentados
-a muitos repositórios pela metade.
+Meu foco é desenvolvimento web e programação com Python e SQL. Estou começando também
+os estudos em cibersegurança. Prefiro ter poucos projetos bem documentados a muitos
+repositórios pela metade.
 
 ## Stack
 
@@ -26,9 +25,11 @@ a muitos repositórios pela metade.
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-**Banco de dados**
+**Linguagens e dados**
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 **Ferramentas**
 
@@ -42,18 +43,15 @@ a muitos repositórios pela metade.
 
 ## Projetos
 
+**[vagas-estagio-sql-puro](https://github.com/pgabriel-dev/vagas-estagio-sql-puro)**
+CRUD de vagas de estágio em Python com SQLite puro, sem framework. Menu no terminal,
+as quatro operações com SQL e testes automatizados com unittest.
+
 **[Relatorio-ACBr](https://github.com/pgabriel-dev/Relatorio-ACBr)**
-Estudo sobre geração de relatórios e automação comercial usando o framework ACBr.
-`ACBr` `Relatórios` `Estudo de caso`
+Estudo de caso sobre geração de relatórios e automação comercial com o framework ACBr.
 
 ## Atualmente
 
-- Aprofundando JavaScript e modelagem de banco de dados
-- Construindo projetos práticos para compor portfólio
+- Cursando Desenvolvimento de Sistemas na ETEC
+- Praticando Python, SQL e desenvolvimento web
 - Iniciando os fundamentos de cibersegurança
-
-## Contato
-
-- LinkedIn — [Paulo Gabriel](https://www.linkedin.com/in/SEU-PERFIL)
-- E-mail — seu.email@exemplo.com
-- Instagram — [@_pgxzt](https://instagram.com/_pgxzt)
