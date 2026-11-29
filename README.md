@@ -18,8 +18,8 @@
                 3
 ```
 
-[![Instagram](https://img.shields.io/badge/Instagram-000000?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/_pgxzt)
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/pgabriel-dev)
+[![Instagram](https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_pgxzt)
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pgabriel-dev)
 
 ---
 
@@ -37,5 +37,20 @@ cria soluções digitais para comércios da região. Por lá eu trabalho com pla
 sites e sistemas simples para pequenos negócios. É a melhor forma de aprender que eu
 encontrei, porque o problema é real e o cliente cobra o resultado.
 
-O que procuro agora é o primeiro estágio na área, para aprender com quem já está no
-mercado e ganhar experiência trabalhando em time.
+No momento estou estudando JavaScript e modelagem de banco de dados, e praticando com
+projetos próprios. O que procuro agora é o primeiro estágio na área, para aprender com
+quem já está no mercado e ganhar experiência trabalhando em time.
+
+## O que eu faço
+
+```text
+sites e landing pages..... institucional, cardápio, catálogo
+plaquinhas NFC............ links, contatos e avaliações
+sistemas simples.......... cadastro, agendamento, relatórios
+automação................. Python, SQL e pequenos scripts
+```
+
+## Contato
+
+- Instagram — [@_pgxzt](https://instagram.com/_pgxzt)
+- GitHub — [pgabriel-dev](https://github.com/pgabriel-dev)
