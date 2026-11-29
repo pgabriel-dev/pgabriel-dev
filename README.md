@@ -1,31 +1,42 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Paulo Gabriel - Desenvolvedor em formação"/>
+# Paulo Gabriel
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/_pgxzt)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/pgabriel-dev)
+`Desenvolvedor em formação` `Desenvolvimento de Sistemas` `Boituva, SP`
+
+[![Instagram](https://img.shields.io/badge/Instagram-000000?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/_pgxzt)
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/pgabriel-dev)
 
 </div>
 
-Estudante de Desenvolvimento de Sistemas na ETEC Valdivino Antonio Marcusso, em Boituva
-(SP). Aprendo construindo: Python, SQL e desenvolvimento web.
+---
 
-**Sobre**
+Estudante de Desenvolvimento de Sistemas na ETEC Valdivino Antonio Marcusso.
+Aprendo construindo: Python, SQL e desenvolvimento web.
+
+## Sobre
 
 - Cursando o técnico em Desenvolvimento de Sistemas
-- Foco em Python, SQL e web (HTML, CSS e JavaScript)
+- Foco em Python, SQL e web
 - Começando os fundamentos de cibersegurança
 - Procurando o primeiro estágio na área
 
-**Stack**
+## Stack
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,mysql,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, Python, MySQL, Git, GitHub, VS Code"/>
+| | |
+|---|---|
+| **Linguagens** | Python · JavaScript |
+| **Web** | HTML · CSS |
+| **Dados** | MySQL · SQLite |
+| **Ferramentas** | Git · GitHub · VS Code |
 
-**Projetos**
+## Projetos
 
 **[vagas-estagio-sql-puro](https://github.com/pgabriel-dev/vagas-estagio-sql-puro)**
+
 CRUD de vagas de estágio em Python com SQLite puro, sem framework. Menu no terminal,
 as quatro operações em SQL e testes automatizados com `unittest`.
 
 **[Relatorio-ACBr](https://github.com/pgabriel-dev/Relatorio-ACBr)**
+
 Estudo de caso sobre geração de relatórios e automação comercial com o framework ACBr.
