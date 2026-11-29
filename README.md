@@ -18,8 +18,10 @@
                 3
 ```
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paulo-gabriel-lopes-2560a23b1/)
 [![Instagram](https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_pgxzt)
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pgabriel-dev)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-000000?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5515991885196)
+[![E-mail](https://img.shields.io/badge/E--mail-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabriel638373@gmail.com)
 
 ---
 
@@ -52,5 +54,8 @@ automação................. Python, SQL e pequenos scripts
 
 ## Contato
 
-- Instagram — [@_pgxzt](https://instagram.com/_pgxzt)
-- GitHub — [pgabriel-dev](https://github.com/pgabriel-dev)
+- **WhatsApp** — [+55 15 99188-5196](https://wa.me/5515991885196)
+- **E-mail** — [gabriel638373@gmail.com](mailto:gabriel638373@gmail.com)
+- **LinkedIn** — [paulo-gabriel-lopes](https://www.linkedin.com/in/paulo-gabriel-lopes-2560a23b1/)
+- **Instagram** — [@_pgxzt](https://instagram.com/_pgxzt)
+- **Kivo Digital** — [@kivodigital_](https://www.instagram.com/kivodigital_/)
