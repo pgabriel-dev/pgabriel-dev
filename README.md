@@ -46,10 +46,12 @@ quem já está no mercado e ganhar experiência trabalhando em time.
 ## O que eu faço
 
 ```text
-sites e landing pages..... institucional, cardápio, catálogo
-plaquinhas NFC............ links, contatos e avaliações
-sistemas simples.......... cadastro, agendamento, relatórios
-automação................. Python, SQL e pequenos scripts
+┌──────────────────────────────────────────────────────────────┐
+│ sites e landing pages..... institucional, cardápio, catálogo │
+│ plaquinhas NFC............ links, contatos e avaliações      │
+│ sistemas simples.......... cadastro, agendamento, relatórios │
+│ automação................. Python, SQL e pequenos scripts    │
+└──────────────────────────────────────────────────────────────┘
 ```
 
 ## Contato
@@ -59,3 +61,7 @@ automação................. Python, SQL e pequenos scripts
 - **LinkedIn** — [paulo-gabriel-lopes](https://www.linkedin.com/in/paulo-gabriel-lopes-2560a23b1/)
 - **Instagram** — [@_pgxzt](https://instagram.com/_pgxzt)
 - **Kivo Digital** — [@kivodigital_](https://www.instagram.com/kivodigital_/)
+
+```text
+            50 41 55 4C 4F · 47 41 42 52 49 45 4C
+```
